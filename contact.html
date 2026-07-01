@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | RedApple School</title>
+  <meta name="description" content="Get in touch with RedApple School for admissions, general inquiries, campus visits, and student support." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="contact-page">
+<header class="page-hero-banner contact-hero-banner">
+  <nav class="navbar">
+    <a class="brand" href="index.html">RedApple</a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle menu" aria-expanded="false">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="student-life.html">Stdnt Life</a>
+      <a href="contact.html">Contact</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme">
+        <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+        <span class="theme-toggle-text">Dark mode</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="page-hero-content">
+    <p class="tag">Contact</p>
+    <h1>We'd Love to Hear From You</h1>
+    <p class="page-hero-intro">
+      Whether you're exploring admissions, have a question about our programs,
+      or want to schedule a campus visit — our team is ready to help.
+    </p>
+    <div class="page-hero-pills">
+      <span>Admissions</span>
+      <span>Campus Tours</span>
+      <span>General Inquiries</span>
+      <span>Student Support</span>
+    </div>
+    <a href="#contact-form" class="btn btn-secondary">Send a Message</a>
+    <a href="#registration" class="btn btn-primary">Book a Visit</a>
+  </div>
+</header>
+
+<main class="page-content">
+
+  <!-- QUICK CONTACT CARDS -->
+  <section class="section contact-cards-section">
+    <div class="section-heading">
+      <h2>Reach Us Directly</h2>
+      <p>Choose the channel that works best for you.</p>
+    </div>
+
+    <div class="contact-grid">
+      <article class="contact-card">
+        <span class="card-icon" aria-hidden="true">📍</span>
+        <h3>Visit Us</h3>
+        <p>RedApple School<br />Banana Road, Ruaka, Kiambu, Kenya</p>
+        <a href="#map" class="contact-card-link">View on map</a>
+      </article>
+
+      <article class="contact-card">
+        <span class="card-icon" aria-hidden="true">📞</span>
+        <h3>Call Us</h3>
+        <p>0717 773 893</p>
+        <a href="tel:+254717773893" class="contact-card-link">Call now</a>
+      </article>
+
+      <article class="contact-card">
+        <span class="card-icon" aria-hidden="true">📧</span>
+        <h3>Email Us</h3>
+        <p>info@redappleschool.com</p>
+        <a href="mailto:info@redappleschool.com" class="contact-card-link">Send email</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO + FORM -->
+  <section class="section split-section contact-form-section" id="contact-form">
+    <div class="contact-details">
+      <h2>Contact Information</h2>
+      <p>
+        Our admissions and front office team is available during school hours
+        to answer your questions and guide you through the next steps.
+      </p>
+
+      <div class="info-list">
+        <div class="info-item">
+          <span class="info-icon" aria-hidden="true">🕒</span>
+          <div>
+            <strong>Office Hours</strong>
+            <p>Monday – Friday, 8:00 AM – 4:30 PM</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon" aria-hidden="true">📍</span>
+          <div>
+            <strong>Address</strong>
+            <p>Banana Road, Ruaka, Kiambu, Kenya</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon" aria-hidden="true">📞</span>
+          <div>
+            <strong>Phone</strong>
+            <p>0717 773 893</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon" aria-hidden="true">📧</span>
+          <div>
+            <strong>Email</strong>
+            <p>info@redappleschool.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-note">
+        <strong>Response time:</strong> We typically reply within 1–2 business days.
+      </div>
+    </div>
+
+    <div class="featured-panel contact-form-panel">
+      <span class="panel-badge">Send a Message</span>
+      <h3>Contact Form</h3>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+254…" />
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" required>
+              <option value="">Select a topic</option>
+              <option value="admissions">Admissions & Enrollment</option>
+              <option value="tour">Campus Tour</option>
+              <option value="academics">Academic Programs</option>
+              <option value="fees">Fees & Payments</option>
+              <option value="other">General Inquiry</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help you…" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-form">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- DEPARTMENTS -->
+  <section class="section">
+    <div class="section-heading">
+      <h2>Who to Contact</h2>
+      <p>Reach the right team for faster assistance.</p>
+    </div>
+
+    <div class="card-grid">
+      <article class="card">
+        <h3>Admissions Office</h3>
+        <p>Enrollment, applications, school tours, and new student onboarding.</p>
+        <p class="card-contact">admissions@redappleschool.com</p>
+      </article>
+
+      <article class="card">
+        <h3>Academic Affairs</h3>
+        <p>Curriculum questions, program details, and academic support services.</p>
+        <p class="card-contact">academics@redappleschool.com</p>
+      </article>
+
+      <article class="card">
+        <h3>Finance Office</h3>
+        <p>Fee structures, payment plans, invoices, and billing inquiries.</p>
+        <p class="card-contact">finance@redappleschool.com</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section split-section">
+    <div>
+      <h2>Frequently Asked Questions</h2>
+      <p>
+        Quick answers to common questions from parents and guardians.
+        Can't find what you need? Send us a message and we'll get back to you.
+      </p>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>How do I apply for admission?</summary>
+        <p>
+          Submit an inquiry through our contact form or email the admissions office.
+          Our team will guide you through the application process and required documents.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Can I schedule a campus visit?</summary>
+        <p>
+          Yes. Campus tours are available on weekdays. Use the
+          <a href="#registration">visit registration form</a> to book a time,
+          or call our front office during office hours.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>What are your school hours?</summary>
+        <p>
+          Classes run Monday through Friday. The front office is open from 8:00 AM
+          to 4:30 PM for inquiries and appointments.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>How soon will I receive a response?</summary>
+        <p>
+          We aim to respond to all inquiries within 1–2 business days. Urgent matters
+          can be addressed by phone during office hours.
+        </p>
+      </details>
+    </div>
+  </section>
+
+  <!-- REGISTRATION -->
+  <section class="section registration-section" id="registration">
+    <div class="section-heading">
+      <h2>Book a Campus Visit</h2>
+      <p>Register below and our admissions team will confirm your tour date and time.</p>
+    </div>
+
+    <div class="registration-panel">
+      <h3>Visit Registration Form</h3>
+      <p>Please fill in your details. Tours are available Monday – Friday during office hours.</p>
+
+      <form class="registration-form contact-form" action="#" method="post">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reg-parent-name">Parent / Guardian Name</label>
+            <input type="text" id="reg-parent-name" name="parent_name" placeholder="Your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="reg-email">Email Address</label>
+            <input type="email" id="reg-email" name="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reg-phone">Phone Number</label>
+            <input type="tel" id="reg-phone" name="phone" placeholder="+254…" required />
+          </div>
+
+          <div class="form-group">
+            <label for="reg-child-name">Child's Name</label>
+            <input type="text" id="reg-child-name" name="child_name" placeholder="Student's full name" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reg-grade">Grade Applying For</label>
+            <select id="reg-grade" name="grade" required>
+              <option value="">Select a grade</option>
+              <option value="early-years">Early Years</option>
+              <option value="grade-1">Grade 1</option>
+              <option value="grade-2">Grade 2</option>
+              <option value="grade-3">Grade 3</option>
+              <option value="grade-4">Grade 4</option>
+              <option value="grade-5">Grade 5</option>
+              <option value="grade-6">Grade 6</option>
+              <option value="grade-7">Grade 7</option>
+              <option value="grade-8">Grade 8</option>
+              <option value="grade-9">Grade 9</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-visitors">Number of Visitors</label>
+            <select id="reg-visitors" name="visitors" required>
+              <option value="">Select</option>
+              <option value="1">1 person</option>
+              <option value="2">2 people</option>
+              <option value="3">3 people</option>
+              <option value="4">4+ people</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reg-date">Preferred Visit Date</label>
+            <input type="date" id="reg-date" name="visit_date" required />
+          </div>
+
+          <div class="form-group">
+            <label for="reg-time">Preferred Time</label>
+            <select id="reg-time" name="visit_time" required>
+              <option value="">Select a time</option>
+              <option value="08:00">8:00 AM</option>
+              <option value="09:00">9:00 AM</option>
+              <option value="10:00">10:00 AM</option>
+              <option value="11:00">11:00 AM</option>
+              <option value="13:00">1:00 PM</option>
+              <option value="14:00">2:00 PM</option>
+              <option value="15:00">3:00 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="reg-notes">Additional Notes</label>
+          <textarea id="reg-notes" name="notes" rows="4" placeholder="Any questions or special requests for your visit…"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-form">Submit Registration</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- MAP + VISIT -->
+  <section class="section" id="map">
+    <div class="section-heading">
+      <h2>Find Our Campus</h2>
+      <p>Located along Banana Road in Ruaka, Kiambu — easily accessible for families across the area.</p>
+    </div>
+
+    <div class="map-visit-grid">
+      <div class="map-placeholder" role="img" aria-label="Map showing RedApple School location on Banana Road, Ruaka, Kiambu, Kenya">
+        <div class="map-overlay">
+          <span class="map-pin" aria-hidden="true">📍</span>
+          <p><strong>RedApple School</strong></p>
+          <p>Banana Road, Ruaka, Kiambu, Kenya</p>
+        </div>
+      </div>
+
+      <div class="visit-panel">
+        <h3>Plan Your Visit</h3>
+        <p>
+          We welcome parents and guardians to tour our campus, meet our educators,
+          and experience the RedApple learning environment firsthand.
+        </p>
+        <ul class="check-list">
+          <li>Guided campus tours available</li>
+          <li>Meet with admissions staff</li>
+          <li>See classrooms and facilities</li>
+          <li>Ask questions about programs and fees</li>
+        </ul>
+        <div class="campus-preview">
+          <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=80" alt="Classroom at RedApple School" />
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="Students playing sports" />
+        </div>
+        <a href="student-life.html" class="btn">View Campus</a>
+        <a href="#registration" class="btn btn-primary">Book a Visit</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="featured-copy">
+      <h2>Ready to Join RedApple?</h2>
+      <p>
+        Take the first step toward a bright future for your child. Our admissions
+        team is here to walk you through every stage of the enrollment process.
+      </p>
+      <a href="academics.html" class="btn">Explore Academics</a>
+      <a href="#registration" class="btn btn-primary">Start Application</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div>
+    <h3>RedApple School</h3>
+    <p>Inspiring excellence through quality education.</p>
+    <p class="developer-credit">© 2026 RedApple School</p>
+  </div>
+
+  <div class="footer-links">
+    <h4>Quick Links</h4>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="academics.html">Academics</a>
+    <a href="student-life.html">Stdnt Life</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div class="footer-links">
+    <h4>Stdnt Life</h4>
+    <a href="student-life.html#facilities">Facilities</a>
+    <a href="student-life.html#sports">Sports</a>
+    <a href="student-life.html#gallery">Gallery</a>
+  </div>
+
+  <div>
+    <h4>Contact</h4>
+    <p>Banana Road, Ruaka, Kiambu, Kenya</p>
+    <p>Email: info@redappleschool.com</p>
+    <p>Phone: 0717 773 893</p>
+  </div>
+</footer>
+
+<script src="theme.js"></script>
+</body>
+</html>
